@@ -1,6 +1,6 @@
 ### constants.py
 
-mysqlpassword=""
+mysqlpassword="" # match the systems MySQL password chosen when installing
 
 cellstyle=["simple", "github", "grid", "fancy_grid", "pipe", "orgtbl"][3]
 
