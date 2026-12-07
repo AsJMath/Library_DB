@@ -10,6 +10,7 @@ from matplotlib.ticker import MaxNLocator
 import textwrap
 
 plt.rcParams["toolbar"]="None"
+# rcParams is matplotlib's global settings dictionary which defines the settings and principles to be followed when rendering figures
 
 # HELPER FUNCTIONS
 def blank(x, y):
@@ -18,6 +19,8 @@ def blank(x, y):
 def pie_chart(fractions_sequence, label_sequence, color_list=None, title=None, explode_sequence=None):
     try: # If no data is present in tables, plt.pie raises an exception ValueError: All wedge sizes are zero
         plt.pie(fractions_sequence, labels=label_sequence, autopct='%1.1f%%', startangle=90, pctdistance=0.85, labeldistance=1.1, colors=color_list, explode=explode_sequence)
+        # autopct prints the percentage of each slice down to 1 decimal place
+        # explode is the list of offsets that can pull out each slice independently 
     except:
         print("Unable to provide chart.")
         return
